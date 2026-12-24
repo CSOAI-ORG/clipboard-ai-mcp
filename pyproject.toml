@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "clipboard-ai-mcp"
-version = "1.0.13"
+version = "1.0.14"
 readme = "README.md"
 description = "AI-powered clipboard ai MCP server for agents. Supports get clipboard, set clipboard, clipboard history. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-clipboard-ai-mcp = "server:main"
-clipboard_ai_mcp = "server:main"
+clipboard-ai-mcp = "clipboard_ai_mcp.server:main"
+clipboard_ai_mcp = "clipboard_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["clipboard_ai_mcp"]

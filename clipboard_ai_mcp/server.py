@@ -3,7 +3,7 @@
 In-memory clipboard with history and smart paste operations. — MEOK AI Labs."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, re, hashlib
 from datetime import datetime, timezone
